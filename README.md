@@ -70,7 +70,8 @@ Additional topics will be added continuously as my experience grows.
 - SSH  
 - Git  
 - Vim / Nano  
-- Networking tools such as netstat, ss, and tcpdump  
+- Networking tools such as netstat, ss, and tcpdump
+- Docker
 
 ---
 
