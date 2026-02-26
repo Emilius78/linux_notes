@@ -1,4 +1,4 @@
-# linux_notes
+# Linux Notes
 
 ## Overview
 
